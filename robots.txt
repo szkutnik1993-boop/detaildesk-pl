@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /zlecenie/
+Disallow: /umow/
+
+Sitemap: https://detaildesk.pl/sitemap.xml
