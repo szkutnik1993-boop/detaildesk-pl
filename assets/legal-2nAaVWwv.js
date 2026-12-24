@@ -1,0 +1,1 @@
+import{j as t}from"./booking-B07e-FYL.js";function n({height:s=40,className:o=""}){const r=Math.round(s*3036/520);return t.jsx("img",{className:`brand-logo ${o}`.trim(),src:"/logo.svg",width:r,height:s,alt:"DetailDesk"})}const c="2026-12-03",i={terms:"regulamin/",privacy:"prywatnosc/"};export{n as B,i as L,c as T};
